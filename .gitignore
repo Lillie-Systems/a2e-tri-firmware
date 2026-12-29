@@ -1,0 +1,6 @@
+# Firmware is attached to GitHub Releases, never committed.
+# Allow only the text files of this repository.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
